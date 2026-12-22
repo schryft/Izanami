@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <title>izanami</title>
+        <link rel="stylesheet" href="/app.css" />
+    </head>
+    <body>
+        <header class="side">
+            <h1>izanami</h1>
+            <nav class="tabs" id="tabs" aria-label="Seções"></nav>
+            <div class="reaper" aria-hidden="true"></div>
+            <button class="btn apply" id="btn-apply">Aplicar no Discord</button>
+            <p class="status" id="status" role="status"></p>
+        </header>
+
+        <main class="panel" id="panel"></main>
+
+        <aside class="stage" id="stage">
+            <nav class="views" aria-label="Prévia interativa">
+                <button data-view="chat" aria-pressed="true">Conversa</button>
+                <button data-view="friends">Amigos</button>
+                <button data-view="card">Cartão</button>
+                <button data-view="profile">Perfil</button>
+            </nav>
+            <div id="viewport">
+                <iframe id="preview" src="/preview-frame.html" title="Prévia interativa do Discord"></iframe>
+            </div>
+        </aside>
+
+        <div class="toast" id="toast" role="status" hidden></div>
+
+        <dialog id="ask-dialog" class="dialog narrow">
+            <form method="dialog">
+                <h3 id="ask-title"></h3>
+                <p id="ask-text"></p>
+                <div class="actions end">
+                    <button class="btn" value="cancel">Cancelar</button>
+                    <button class="btn solid" value="ok" id="ask-ok"></button>
+                </div>
+            </form>
+        </dialog>
+
+        <dialog id="svg-dialog" class="dialog">
+            <form method="dialog">
+                <h3>Colar SVG do ícone</h3>
+                <p>
+                    Cole o código de um <code>&lt;svg&gt;</code>, de preferência 24×24. Ele recebe a cor do
+                    ícone original.
+                </p>
+                <textarea
+                    id="svg-input"
+                    class="code"
+                    rows="9"
+                    spellcheck="false"
+                    aria-label="Código SVG"
+                    maxlength="400000"
+                ></textarea>
+                <div class="actions end">
+                    <button class="btn" value="cancel">Cancelar</button>
+                    <button class="btn solid" value="ok">Usar este ícone</button>
+                </div>
+            </form>
+        </dialog>
+
+        <dialog id="css-dialog" class="dialog">
+            <form method="dialog">
+                <h3>CSS gerado</h3>
+                <textarea
+                    id="css-output"
+                    class="code"
+                    rows="18"
+                    spellcheck="false"
+                    aria-label="CSS gerado"
+                    readonly
+                ></textarea>
+                <div class="actions end">
+                    <button class="btn" type="button" id="css-copy">Copiar</button>
+                    <button class="btn solid">Fechar</button>
+                </div>
+            </form>
+        </dialog>
+
+        <script type="module" src="/app.js"></script>
+    </body>
+</html>
