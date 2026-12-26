@@ -1,0 +1,17 @@
+{
+  "name": "Vidro",
+  "description": "Painéis translúcidos com desfoque. Combina com uma imagem de fundo.",
+  "preview": { "accent": "#8ab4ff", "bg": "#1b2233", "bg2": "#242e44" },
+  "config": {
+    "colors": {
+      "frame": "#121826", "sidebar": "#182033", "chat": "#1f2940", "surface": "#28344f",
+      "floating": "#0d121d", "input": "#2a3754", "text": "#e9edf7", "textStrong": "#ffffff",
+      "textMuted": "#9fabc4", "textSubtle": "#7f8ca8", "link": "#9cc6ff", "accent": "#8ab4ff",
+      "accentText": "#0c1730", "mentionBg": "#33447a", "mentionText": "#d3e2ff",
+      "success": "#5fe0b0", "danger": "#ff6b85", "warning": "#ffcc66", "border": "#3a4a6b",
+      "scrollbar": "#4d618a", "codeBg": "#0d121d"
+    },
+    "surface": { "glass": true, "opacity": 0.65, "blur": 18, "radius": 18 },
+    "fonts": { "messageSize": 16, "lineHeight": 1.45 }
+  }
+}
