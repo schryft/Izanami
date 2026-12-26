@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR" class="theme-dark">
+    <head>
+        <meta charset="utf-8" />
+        <title>Discord</title>
+        <link rel="stylesheet" href="/preview-base.css" />
+        <link rel="stylesheet" href="/preview-frame.css" />
+        <style id="izanami-theme"></style>
+    </head>
+    <body>
+        <div id="app-mount">
+            <div class="app_izn">
+                <div class="bg_izn"></div>
+                <div class="layers_izn">
+                    <div class="baseLayer_izn">
+                        <div class="base_izn">
+                            <div class="bar_izn">
+                                <span></span>
+                                <div class="toolbar_izn">
+                                    <button type="button" tabindex="-1" aria-label="Caixa de entrada">
+                                        <svg
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="1.9"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        >
+                                            <path d="M3 13l3-8h12l3 8v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z" />
+                                            <path d="M3 13h5l1.5 2.5h5L16 13h5" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="content_izn">
+                                <div class="sidebar_izn">
+                                    <nav class="wrapper_izn guilds_izn">
+                                        <div class="guild home">
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                width="22"
+                                                height="22"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="1.9"
+                                                stroke-linejoin="round"
+                                            >
+                                                <path d="M4 5h16v11H11l-4 4v-4H4z" />
+                                            </svg>
+                                        </div>
+                                        <div class="guild-sep"></div>
+                                        <div class="guild active">I</div>
+                                        <div class="guild">Y</div>
+                                        <div class="guild">Z</div>
+                                        <div class="guild">T</div>
+                                        <div class="guild add">
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                width="18"
+                                                height="18"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                            >
+                                                <path d="M12 5v14M5 12h14" />
+                                            </svg>
+                                        </div>
+                                    </nav>
+                                    <div class="sidebarList_izn">
+                                        <nav class="privateChannels_izn">
+                                            <header class="server-header">
+                                                <span>izanami</span>
+                                                <svg
+                                                    viewBox="0 0 24 24"
+                                                    width="14"
+                                                    height="14"
+                                                    fill="none"
+                                                    stroke="currentColor"
+                                                    stroke-width="2.2"
+                                                    stroke-linecap="round"
+                                                >
+                                                    <path d="M6 9l6 6 6-6" />
+                                                </svg>
+                                            </header>
+                                            <div class="scroller_izn">
+                                                <div class="category">Canais de texto</div>
+                                                <div class="channel_izn selected">
+                                                    <span class="hash">#</span>
+                                                    <span class="cname">geral</span>
+                                                </div>
+                                                <div class="channel_izn">
+                                                    <span class="hash">#</span>
+                                                    <span class="cname">jogos</span>
+                                                </div>
+                                                <div class="channel_izn">
+                                                    <span class="hash">#</span>
+                                                    <span class="cname">imagens</span>
+                                                </div>
+                                                <div class="channel_izn">
+                                                    <span class="hash">#</span>
+                                                    <span class="cname">músicas</span>
+                                                </div>
+                                                <div class="category">Canais de voz</div>
+                                                <div class="channel_izn">
+                                                    <svg
+                                                        viewBox="0 0 24 24"
+                                                        width="18"
+                                                        height="18"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="1.9"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                        aria-hidden="true"
+                                                    >
+                                                        <path
+                                                            d="M4 9.5v5h3.5L12 18V6L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"
+                                                        />
+                                                    </svg>
+                                                    <span class="cname">sala 1</span>
+                                                </div>
+                                                <div class="channel_izn">
+                                                    <svg
+                                                        viewBox="0 0 24 24"
+                                                        width="18"
+                                                        height="18"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="1.9"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                        aria-hidden="true"
+                                                    >
+                                                        <path
+                                                            d="M4 9.5v5h3.5L12 18V6L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"
+                                                        />
+                                                    </svg>
+                                                    <span class="cname">sala 2</span>
+                                                </div>
+                                            </div>
+                                        </nav>
+                                    </div>
+                                    <section class="panels_izn">
+                                        <div class="avatar_izn">
+                                            <img
+                                                id="preview-avatar"
+                                                src="/avatars/0/preview.svg"
+                                                alt=""
+                                            /><span class="status-dot online"></span>
+                                        </div>
+                                        <div class="user-meta"><strong>yasuo</strong><span>Online</span></div>
+                                        <button type="button" tabindex="-1" aria-label="Silenciar">
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="1.9"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            >
+                                                <rect x="9" y="3" width="6" height="11" rx="3" />
+                                                <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" />
+                                            </svg>
+                                        </button>
+                                        <button type="button" tabindex="-1" aria-label="Ensurdecer">
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="1.9"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            >
+                                                <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+                                                <rect x="3" y="14" width="4" height="7" rx="2" />
+                                                <rect x="17" y="14" width="4" height="7" rx="2" />
+                                            </svg>
+                                        </button>
+                                        <button
+                                            type="button"
+                                            tabindex="-1"
+                                            aria-label="Configurações do usuário"
+                                        >
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="1.9"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            >
+                                                <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+                                                <circle cx="15" cy="7" r="2.2" />
+                                                <circle cx="9" cy="17" r="2.2" />
+                                            </svg>
+                                        </button>
+                                    </section>
+                                </div>
+                                <div class="page_izn">
+                                    <div class="chat_izn">
+                                        <section class="title_izn themed_izn">
+                                            <span class="hash">#</span><strong>geral</strong>
+                                            <div class="toolbar_izn">
+                                                <button
+                                                    type="button"
+                                                    tabindex="-1"
+                                                    aria-label="Mensagens fixadas"
+                                                >
+                                                    <svg
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="1.9"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                    >
+                                                        <path d="M9 3h6l-1 6 3 3v2H7v-2l3-3z" />
+                                                        <path d="M12 14v7" />
+                                                    </svg>
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    tabindex="-1"
+                                                    aria-label="Mostrar lista de membros"
+                                                >
+                                                    <svg
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="1.9"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                    >
+                                                        <circle cx="9" cy="8" r="3.2" />
+                                                        <path d="M3 19a6 6 0 0 1 12 0" />
+                                                        <path
+                                                            d="M16 5.3a3.2 3.2 0 0 1 0 5.4M17.5 14.2A5.5 5.5 0 0 1 21 19"
+                                                        />
+                                                    </svg>
+                                                </button>
+                                                <button type="button" tabindex="-1" aria-label="Pesquisar">
+                                                    <svg
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="1.9"
+                                                        stroke-linecap="round"
+                                                    >
+                                                        <circle cx="11" cy="11" r="7" />
+                                                        <path d="M20 20l-4.2-4.2" />
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                        </section>
+                                        <div class="row">
+                                            <main class="chatContent_izn">
+                                                <div class="messagesWrapper_izn"></div>
+                                                <div class="channelTextArea_izn">
+                                                    <button
+                                                        type="button"
+                                                        tabindex="-1"
+                                                        aria-label="Enviar um arquivo"
+                                                    >
+                                                        <svg
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            stroke="currentColor"
+                                                            stroke-width="1.9"
+                                                            stroke-linecap="round"
+                                                            stroke-linejoin="round"
+                                                        >
+                                                            <path
+                                                                d="M20 11.5l-8.2 8.2a5 5 0 0 1-7.1-7.1l8.6-8.6a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"
+                                                            />
+                                                        </svg>
+                                                    </button>
+                                                    <input
+                                                        class="placeholder markup_izn"
+                                                        maxlength="320"
+                                                        placeholder="Conversar em #geral"
+                                                        aria-label="Mensagem de teste"
+                                                    />
+                                                    <button
+                                                        type="button"
+                                                        tabindex="-1"
+                                                        aria-label="Abrir seletor de GIF"
+                                                    >
+                                                        <svg
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            stroke="currentColor"
+                                                            stroke-width="1.8"
+                                                            stroke-linecap="round"
+                                                            stroke-linejoin="round"
+                                                        >
+                                                            <rect x="3" y="5" width="18" height="14" rx="3" />
+                                                            <path
+                                                                d="M8.6 10.4H7a1.8 1.8 0 0 0 0 3.6h1.4v-1.7"
+                                                            />
+                                                        </svg>
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        tabindex="-1"
+                                                        aria-label="Selecionar emoji"
+                                                    >
+                                                        <svg
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            stroke="currentColor"
+                                                            stroke-width="1.9"
+                                                            stroke-linecap="round"
+                                                            stroke-linejoin="round"
+                                                        >
+                                                            <circle cx="12" cy="12" r="9" />
+                                                            <path d="M8.5 14.5a4.5 4.5 0 0 0 7 0" />
+                                                            <circle
+                                                                cx="9"
+                                                                cy="10"
+                                                                r="1"
+                                                                fill="currentColor"
+                                                                stroke="none"
+                                                            />
+                                                            <circle
+                                                                cx="15"
+                                                                cy="10"
+                                                                r="1"
+                                                                fill="currentColor"
+                                                                stroke="none"
+                                                            />
+                                                        </svg>
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        tabindex="-1"
+                                                        aria-label="Enviar mensagem"
+                                                    >
+                                                        <svg
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            stroke="currentColor"
+                                                            stroke-width="1.9"
+                                                            stroke-linecap="round"
+                                                            stroke-linejoin="round"
+                                                        >
+                                                            <path d="M21 3L10 14M21 3l-7 18-4-7-7-4z" />
+                                                        </svg>
+                                                    </button>
+                                                </div>
+                                            </main>
+                                            <aside class="membersWrap_izn">
+                                                <div class="group">Online, 3</div>
+                                                <div class="member_izn">
+                                                    <div class="avatar_izn">
+                                                        Y<span class="status-dot online"></span>
+                                                    </div>
+                                                    <span class="mname">yasuo</span>
+                                                </div>
+                                                <div class="member_izn">
+                                                    <div class="avatar_izn">
+                                                        Z<span class="status-dot dnd"></span>
+                                                    </div>
+                                                    <span class="mname">zed</span>
+                                                </div>
+                                                <div class="member_izn">
+                                                    <div class="avatar_izn">
+                                                        T<span class="status-dot idle"></span>
+                                                    </div>
+                                                    <span class="mname">talon</span>
+                                                </div>
+                                            </aside>
+                                        </div>
+                                    </div>
+                                    <section class="friends" hidden>
+                                        <header class="title_izn">
+                                            <strong>Amigos</strong>
+                                            <button class="filter active">Disponível</button>
+                                            <button class="filter">Todos</button>
+                                            <button role="tab" class="item_izn addFriend_izn">
+                                                <span>Adicionar amigo</span>
+                                            </button>
+                                        </header>
+                                        <div class="tabBody_izn">
+                                            <section class="peopleColumn_izn">
+                                                <div class="friendList">
+                                                    <h3>Usuários adicionados</h3>
+                                                    <button>yasuo</button>
+                                                    <button>zed</button>
+                                                    <button>talon</button>
+                                                    <button hidden>akali</button>
+                                                </div>
+                                                <form hidden>
+                                                    <h3>Adicionar amigo</h3>
+                                                    <p>Simulação local. Nenhum convite será enviado.</p>
+                                                    <input
+                                                        placeholder="Nome de usuário"
+                                                        maxlength="32"
+                                                        required
+                                                    />
+                                                    <button>Simular convite</button>
+                                                    <p role="status"></p>
+                                                </form>
+                                            </section>
+                                            <aside class="nowPlayingColumn_izn">
+                                                <h3>Ativo agora</h3>
+                                                <button>yasuo · Online</button>
+                                                <button>talon · Ausente</button>
+                                            </aside>
+                                        </div>
+                                    </section>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="profileLayer accountPopout_izn" hidden>
+            <section class="user-profile-popout" role="dialog" aria-label="Meu perfil">
+                <div class="inner_izn">
+                    <div class="profile_izn">
+                        <div class="profileHeader_izn">
+                            <div class="banner_izn"><div class="fill_izn banner_izn"></div></div>
+                            <img class="portrait" src="/avatars/0/preview.svg" alt="Avatar" />
+                        </div>
+                        <div class="details">
+                            <h2>yasuo</h2>
+                            <p class="muted">Online</p>
+                            <div class="editProfileButton_izn">
+                                <button class="primary_izn">Editar perfil</button>
+                            </div>
+                            <div class="section_izn">
+                                <strong>Bio</strong>
+                                <p>Entre música e jogos.</p>
+                            </div>
+                            <div class="section_izn">Insígnias</div>
+                        </div>
+                    </div>
+                    <aside class="wall">
+                        <h2>Mural</h2>
+                        <div class="widget_izn">Jogo favorito</div>
+                        <div class="widget_izn">Playlist da semana</div>
+                    </aside>
+                </div>
+            </section>
+            <button class="closeCard" aria-label="Fechar perfil">×</button>
+        </div>
+        <script src="/runtime.js"></script>
+        <script src="/preview-frame.js"></script>
+    </body>
+</html>
