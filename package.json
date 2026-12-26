@@ -1,0 +1,17 @@
+{
+  "name": "izanami",
+  "productName": "izanami",
+  "version": "1.2.0",
+  "private": true,
+  "description": "izanami - programa para personalizar o Discord: tema, fontes, ícones, fundo, avatar e capa de perfil.",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "node tools/build-dist.js"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.4",
+    "electron": "45.2.3",
+    "resedit": "1.7.2"
+  }
+}
